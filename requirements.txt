@@ -1,0 +1,10 @@
+langchain
+langchain-huggingface
+langchain-community
+langchain-core
+huggingface-hub
+sentence-transformers
+supabase
+python-dotenv
+pypdf
+faiss-cpu
