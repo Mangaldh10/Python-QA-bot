@@ -1,6 +1,6 @@
 # 🧠 Python QA Bot (AI-Powered Question Answering System)
 
-An AI-powered question answering system built using LLMs, vector embeddings, and memory integration.
+An AI-powered question answering system built using LLMs, vector embeddings and memory integration.
 
 This project demonstrates how Large Language Models (LLMs) can be enhanced using Retrieval-Augmented Generation (RAG) and session memory.
 
